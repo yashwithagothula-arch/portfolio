@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+#resume {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.resume-container {
+    max-width: 700px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    text-align: left;
+}
+
+.resume-container h3 {
+    margin-top: 20px;
+    color: #00ff88;
+}
+
+.resume-container p,
+.resume-container li {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.resume-container ul {
+    padding-left: 20px;
+}
+/* Button upgrade */
+.btn {
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #4da6ff;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #ccc;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    gap: 40px;
+}
+
+.avatar img {
+    width: 180px;
+    border-radius: 50%;
+}
+
+.hero-card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    animation: fadeIn 1.5s;
+}
+
+.hero-card h1 {
+    color: #4da6ff;
+}
+
+.hero-card h3 {
+    color: #00ff88;
+}
+
+.hero-card p {
+    margin: 15px 0;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.blue { background: #4da6ff; }
+.green { background: #00cc66; }
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* SECTIONS */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.project-card {
+    background: rgba(255,255,255,0.1);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; }
+}

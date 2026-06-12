@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yashwitha Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Yashwitha Portfolio</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#resume">Resume</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="avatar">
+        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png">
+    </div>
+
+    <div class="hero-card">
+        <h4>Hello, I'm</h4>
+        <h1>Yashwitha Gothula</h1>
+        <h3>AI & ML Engineering Student</h3>
+
+        <p>
+            Passionate about building intelligent systems and solving real-world problems using Machine Learning and Web Development.
+        </p>
+
+        <div class="buttons">
+            <button onclick="scrollToSection('projects')" class="btn blue">View Projects</button>
+            <button onclick="scrollToSection('contact')" class="btn green">Contact Me</button>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Motivated AI & Machine Learning student seeking opportunities to apply technical skills in real-world environments.
+        Eager to learn, grow, and contribute to innovative projects.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>🌿 Plant Disease Detection</h3>
+        <p>Mobile app using ML to detect plant diseases using image processing.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>🌾 Crop Recommendation System</h3>
+        <p>ML model recommending crops based on soil & weather conditions.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>🌦 Weather App</h3>
+        <p>Real-time weather app using OpenWeather API.</p>
+    </div>
+
+<section id="resume">
+    <h2>📄 Resume</h2>
+
+    <div class="resume-container">
+
+        <h3>🎯 Career Objective</h3>
+        <p>
+            Motivated AI & Machine Learning Engineering student passionate about 
+            building intelligent systems and solving real-world problems.
+        </p>
+
+        <h3>🎓 Education</h3>
+        <ul>
+            <li>B.Tech – AI & ML (2024–Present)</li>
+            <li>Intermediate – 95%</li>
+            <li>SSC – 85%</li>
+        </ul>
+
+        <h3>🏆 Certifications</h3>
+        <ul>
+            <li>AI-ML Virtual Internship – Google Developers</li>
+            <li>CSS Certificate – HackerRank</li>
+        </ul>
+
+        <h3>⬇ Resume</h3>
+        <a href="resume.pdf" download class="btn blue">
+            Download Full Resume
+        </a>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Python, Java</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Scikit-learn, Pandas, NumPy</li>
+        <li>Kotlin (Android)</li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: yashwitha.gothula@gmail.com</p>
+    <p>Phone: +91 8978417429</p>
+</section>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
